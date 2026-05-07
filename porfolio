@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      line-height:1.6;
+    }
+
+    header{
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    header h1{
+      font-size:4rem;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:1.2rem;
+      color:#cbd5e1;
+    }
+
+    nav{
+      position:fixed;
+      top:0;
+      width:100%;
+      background:#111827;
+      padding:15px 30px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .projects{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      margin-top:30px;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:20px;
+      border-radius:12px;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      background:#334155;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      background:#111827;
+      color:#94a3b8;
+    }
+
+    button{
+      margin-top:20px;
+      padding:12px 24px;
+      border:none;
+      border-radius:8px;
+      background:#3b82f6;
+      color:white;
+      cursor:pointer;
+      font-size:1rem;
+    }
+
+    button:hover{
+      background:#2563eb;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <h2>Portfolio</h2>
+
+    <div>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Your Name</h1>
+    <p>Web Developer | Designer | Creator</p>
+
+    <button>View My Work</button>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Write something about yourself here.
+      Your skills, experience, passion, and goals.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+      <div class="card">
+        <h3>Project One</h3>
+        <p>Project description goes here.</p>
+      </div>
+
+      <div class="card">
+        <h3>Project Two</h3>
+        <p>Project description goes here.</p>
+      </div>
+
+      <div class="card">
+        <h3>Project Three</h3>
+        <p>Project description goes here.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: your@email.com</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Your Name. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
